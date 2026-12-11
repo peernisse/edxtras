@@ -9,3 +9,5 @@
 dev/
 docs
 inst/doc
+
+/.quarto/

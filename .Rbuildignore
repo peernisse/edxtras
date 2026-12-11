@@ -7,3 +7,4 @@ dev/
 ^\.github$
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^README\.Rmd$
