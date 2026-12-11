@@ -61,7 +61,6 @@
 </div>
 <!-- badges: start -->
 
-<p><a href="https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a> <a href="https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml" class="external-link"><img src="https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml/badge.svg" alt="test-coverage"></a> <a href="https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a> <!-- badges: end --></p>
 <p>This package supports data validation and quality control monitoring for electronic data exchange (EDX) programs. The functions herein were designed to help validate data sets coming from laboratories and health clinics (e.g., hospitals), though can be applied anywhere routine data validation is implemented in R.</p>
 <div class="section level2">
 <h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
@@ -199,7 +198,7 @@ Example Code
 <span>  <span class="fu"><a href="reference/validateDF.html">validateDF</a></span><span class="op">(</span>df <span class="op">=</span> <span class="va">myDF</span>, rulesObj <span class="op">=</span> <span class="va">myNewRules</span>, ruleset <span class="op">=</span> <span class="st">'myCustomRules'</span><span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co">#&gt;    user  system elapsed </span></span>
-<span><span class="co">#&gt;    1.29    0.05    1.36</span></span>
+<span><span class="co">#&gt;    1.32    0.03    1.37</span></span>
 <span></span>
 <span><span class="co"># Validate dataframe for completeness and validity ----</span></span>
 <span><span class="co">## Add a grouping column to loop on</span></span>
@@ -235,7 +234,7 @@ Example Code
 <span>  <span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co">#&gt;    user  system elapsed </span></span>
-<span><span class="co">#&gt;    0.50    0.05    0.55</span></span>
+<span><span class="co">#&gt;    0.41    0.21    0.61</span></span>
 <span></span>
 <span><span class="co">## With for loop ----</span></span>
 <span><span class="va">output</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/data.frame.html" class="external-link">data.frame</a></span><span class="op">(</span><span class="op">)</span></span>
@@ -250,7 +249,7 @@ Example Code
 <span>  <span class="op">}</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co">#&gt;    user  system elapsed </span></span>
-<span><span class="co">#&gt;    3.25    0.65    3.92</span></span>
+<span><span class="co">#&gt;    3.32    0.86    4.17</span></span>
 <span><span class="va">output</span></span>
 <span><span class="co">#&gt; # A tibble: 6 × 5</span></span>
 <span><span class="co">#&gt;   Groups metric       numbers chars dates</span></span>
@@ -274,7 +273,7 @@ Example Code
 <span>  <span class="op">)</span></span>
 <span><span class="op">)</span></span>
 <span><span class="co">#&gt;    user  system elapsed </span></span>
-<span><span class="co">#&gt;    2.94    0.69    3.71</span></span>
+<span><span class="co">#&gt;    3.12    0.64    3.80</span></span>
 <span><span class="va">output</span></span>
 <span><span class="co">#&gt; # A tibble: 6 × 5</span></span>
 <span><span class="co">#&gt;   Groups metric       numbers chars dates</span></span>
@@ -315,8 +314,10 @@ Example Code
 <h2 data-toc-skip>Dev status</h2>
 <ul class="list-unstyled">
 <li><a href="https://lifecycle.r-lib.org/articles/stages.html#experimental" class="external-link"><img src="https://img.shields.io/badge/lifecycle-experimental-orange.svg" alt="Lifecycle: experimental"></a></li>
-<li><a href=""><img src="https://badgen.net/static/Pkg-Version/1.2.0/blue?icon=%5Bgitlab%5D" alt="Pkg-Version"></a></li>
-<li><a href=""><img src="https://badgen.net/static/R-Version/%3E=3.5/blue?icon=%5Bgitlab%5D" alt="R-Version"></a></li>
+<li><a href="https://peernisse.r-universe.dev/edxtras" class="external-link"><img src="https://peernisse.r-universe.dev/edxtras/badges/version" alt="R-universe-version"></a></li>
+<li><a href="https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml" class="external-link"><img src="https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml/badge.svg" alt="R-CMD-check"></a></li>
+<li><a href="https://codecov.io/gh/peernisse/edxtras" class="external-link"><img src="https://codecov.io/gh/peernisse/edxtras/graph/badge.svg" alt="Codecov test coverage"></a></li>
+<li><a href="https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml" class="external-link"><img src="https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml/badge.svg" alt="pkgdown"></a></li>
 </ul>
 </div>
 

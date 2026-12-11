@@ -1,9 +1,5 @@
 # edxtras
 
-[![R-CMD-check](https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml)
-[![test-coverage](https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml)
-[![pkgdown](https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml)
-
 This package supports data validation and quality control monitoring for
 electronic data exchange (EDX) programs. The functions herein were
 designed to help validate data sets coming from laboratories and health
@@ -130,7 +126,7 @@ system.time(
   validateDF(df = myDF, rulesObj = myNewRules, ruleset = 'myCustomRules')
 )
 #>    user  system elapsed 
-#>    1.29    0.05    1.36
+#>    1.32    0.03    1.37
 
 # Validate dataframe for completeness and validity ----
 ## Add a grouping column to loop on
@@ -166,7 +162,7 @@ system.time(
   )
 )
 #>    user  system elapsed 
-#>    0.50    0.05    0.55
+#>    0.41    0.21    0.61
 
 ## With for loop ----
 output <- data.frame()
@@ -181,7 +177,7 @@ system.time(
   }
 )
 #>    user  system elapsed 
-#>    3.25    0.65    3.92
+#>    3.32    0.86    4.17
 output
 #> # A tibble: 6 × 5
 #>   Groups metric       numbers chars dates
@@ -205,7 +201,7 @@ system.time(
   )
 )
 #>    user  system elapsed 
-#>    2.94    0.69    3.71
+#>    3.12    0.64    3.80
 output
 #> # A tibble: 6 × 5
 #>   Groups metric       numbers chars dates
