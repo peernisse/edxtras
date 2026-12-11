@@ -17,11 +17,9 @@ knitr::opts_chunk$set(
 
 <!-- badges: start -->
 [![Lifecycle: experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
-[![Pkg-Version](https://badgen.net/static/Pkg-Version/1.2.0/blue?icon=[gitlab])]()
-[![R-Version](https://badgen.net/static/R-Version/>=3.5/blue?icon=[gitlab])]()
-
+[![R-universe-version](https://peernisse.r-universe.dev/edxtras/badges/version)](https://peernisse.r-universe.dev/edxtras)
 [![R-CMD-check](https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/R-CMD-check.yaml)
-[![test-coverage](https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/test-coverage.yaml)
+[![Codecov test coverage](https://codecov.io/gh/peernisse/edxtras/graph/badge.svg)](https://codecov.io/gh/peernisse/edxtras)
 [![pkgdown](https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml/badge.svg)](https://github.com/peernisse/edxtras/actions/workflows/pkgdown.yaml)
 <!-- badges: end -->
 
