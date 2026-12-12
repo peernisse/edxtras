@@ -67,7 +67,7 @@ validateDF(myDF, rulesObj = myRules, ruleset = 'myRuleset')
 #> # A tibble: 1 × 3
 #>   numbers chars dates
 #>     <dbl> <dbl> <dbl>
-#> 1      21    58    31
+#> 1      21    58    32
 
 # Change some rules ----
 
@@ -83,5 +83,5 @@ validateDF(myDF, rulesObj = myRules, ruleset = 'myRuleset')
 #> # A tibble: 1 × 3
 #>   numbers chars dates
 #>     <dbl> <dbl> <dbl>
-#> 1      21    19    31
+#> 1      21    19    32
 ```

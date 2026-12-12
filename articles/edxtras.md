@@ -56,7 +56,7 @@ str(df2)
 #>  $ reporter   : chr  "Rep A" "Rep A" "Rep A" "Rep A" ...
 #>  $ description: chr  NA "a slightly longer description" "a slightly longer description" "short description" ...
 #>  $ date       : chr  "2020-01-18" "2025-05-04" "2022-11-19" "2020-06-15" ...
-#>  $ values     : int  686 478 450 643 769 387 699 259 662 980 ...
+#>  $ values     : int  636 131 863 686 478 450 643 769 387 699 ...
 ```
 
 ### Hypothetical validation requirements
@@ -218,7 +218,7 @@ makeValidData(df2,
 #>   reporter metric       description  date values
 #>   <fct>    <chr>              <dbl> <dbl>  <dbl>
 #> 1 Rep A    Completeness        67.2 100    100  
-#> 2 Rep A    Validity            67.2  96.8   90.8
+#> 2 Rep A    Validity            67.2  96.4   89.4
 ```
 
 Let’s use
@@ -268,9 +268,9 @@ purrr::map_df(reps, ~
 #>   reporter metric       description  date values
 #>   <fct>    <chr>              <dbl> <dbl>  <dbl>
 #> 1 Rep A    Completeness        67.2 100    100  
-#> 2 Rep A    Validity            67.2  96.8   90.8
+#> 2 Rep A    Validity            67.2  96.4   89.4
 #> 3 Rep B    Completeness        69.7 100    100  
-#> 4 Rep B    Validity            69.7  96.2   89.7
+#> 4 Rep B    Validity            69.7  96.5   90.6
 #> 5 Rep C    Completeness        66.3 100    100  
-#> 6 Rep C    Validity            66.3  96.3   90.2
+#> 6 Rep C    Validity            66.3  96.2   90.7
 ```

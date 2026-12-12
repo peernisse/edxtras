@@ -61,8 +61,8 @@ names(validRules()[['default']])
 validRules()[["default"]][["lastname"]]
 #> function (x) 
 #> grepl("^[a-zA-Z]+[a-zA-Z,\\',\\- ]*[a-zA-Z ]*?$", x, perl = TRUE)
-#> <bytecode: 0x5761e8b5ecb0>
-#> <environment: 0x5761e9fe37f0>
+#> <bytecode: 0x56b282d88150>
+#> <environment: 0x56b283940008>
 validRules()[["default"]][["lastname"]](df$lastname)
 #> [1] TRUE TRUE
 
