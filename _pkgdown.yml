@@ -5,4 +5,7 @@ template:
   light-switch: true
   theme: gruvbox-light
   theme-dark: gruvbox-dark
+  includes:
+    in_header: | 
+      <meta name="google-site-verification" content="BAg2kuNhTSxKODo_b09NGwxMJ-rIBK_8Wsrolsa_Juc"/>
 
